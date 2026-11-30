@@ -41,7 +41,8 @@ Baldi's Basics Extra Character Madness (complete remake of STOC Pack, a BB+ mod.
 The Nextbot Pack (mod for BB+ that adds in nextbots, which spawn exclusively in a room): Coming soon<br/>
 HTF Pack (happy tree friends themed bb+ mod): Coming soon<br/>
 Funyuns (Keycheat mod for BB+ 0.5.x): Released (v1.0)<br/>
-funy level typeb (BB+ mod that adds tons of new level types, being a "successor" to Lots O' Level Types): Coming soon
+funy level typeb (BB+ mod that adds tons of new level types, being a "successor" to Lots O' Level Types. Also an addon for funy contentb): Coming soon<br/>
+funy contentb (BB+ mod that adds a ton of new content, meant to replace BBECM): Coming soon
 
 <p>* Build number.</p>
 
