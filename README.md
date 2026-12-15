@@ -1,7 +1,7 @@
 # Welcome to HerpyBunny/H3RPY8UNNY/HNick/TehHerpySpartan/HerpFunys/HerpyEdits!/TheFunysNickJrBunniesGlitchyLogoFanaticVideoEditor3708 Qᴴᴰ/HerpyTheWindowsLogoMaker763 HD(*) (short: TFNJBGLFVE3708 Qᴴᴰ/HTWLM763 HD)'s GitHub page!
 > Be tax x mass bar I'm Be Ha
 
-**Upcoming brand change**: HerpyCat/AbstractCat/HerpyMediaEditing/TheAbstractFunyestNickelodeonCatLogoFanVideoMaker3916 Mᴴᴰ/MediaHerpyNickCatLogoEditor917 HD(*) - January 2027
+**Upcoming brand change**: HerpyCat/AbstractCat/HerpyLogoFX/TheAbstractFunyestNickelodeonCatLogoFanVideoMaker3916 Mᴴᴰ/MediaHerpyNickCatLogoEditor917 HD(*) - January 2027
 
 <p>* Starting in mid-May 2027, i will leave the logo editing community, meaning my logo-editing names will be dropped after this date.</p>
 
